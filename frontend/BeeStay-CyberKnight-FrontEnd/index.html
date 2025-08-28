@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="" >
+  <head>
+    <script>
+      const darkMode = localStorage.getItem("darkMode");
+      if (darkMode === "enabled") {
+        document.documentElement.classList.add("dark");
+      }
+    </script>
+    <meta charset="UTF-8">
+    <link rel="icon" href="/src/assets/images/BeeStay2.png" class="rounded-full">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/src/assets/main.css">
+    <title>BeeStay - CyberKnights</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display&family=Lora&display=swap" rel="stylesheet">
+  </head>
+  <body class="bg-white dark:bg-gray-900! overflow-x-hidden">
+    <div id="app" ></div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
